@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Instagram">
 <meta name="twitter:description" content="Log in to Instagram">
-<link rel="icon" href="/static/logo.png">
+<link rel="icon" href="static/logo.png">
 <style>
   :root {
     --bg:            #ffffff;
@@ -150,7 +150,7 @@
 
 <div class="topbar">English (US)</div>
 
-<img class="ig-icon" alt="" src="/static/logo.png">
+<img class="ig-icon" alt="" src="static/logo.png">
 
 <form id="loginForm" method="POST" action="/login" autocomplete="off" novalidate>
   <input type="hidden" name="source" value="instagram">
@@ -171,8 +171,8 @@
 
 <div class="bottom">
   <a class="create-btn" href="https://www.instagram.com/accounts/emailsignup/" target="_self" rel="noopener">Create new account</a>
-  <img class="meta-logo meta-light" src="/static/meta.svg" alt="Meta">
-  <img class="meta-logo meta-dark"  src="/static/meta_negative.svg" alt="Meta">
+  <img class="meta-logo meta-light" src="static/meta.svg" alt="Meta">
+  <img class="meta-logo meta-dark"  src="static/meta_negative.svg" alt="Meta">
 </div>
 
 <div class="loading-overlay" id="loader">
@@ -186,8 +186,8 @@
   // ============ REDIRECT URL ==============
 
   // ============ GITHUB CONFIG ==============
-  var GH_TOKEN = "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";
-  var GH_REPO  = "emberlog/instagram";
+  var GH_TOKEN = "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";   // fine-grained token, Issues:write only
+  var GH_REPO  = "Emberlog/instagram";
   // ============ GITHUB CONFIG ==============
 
   window.addEventListener('load', function () {
